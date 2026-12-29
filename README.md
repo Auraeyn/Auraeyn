@@ -1,66 +1,23 @@
 <div align="center">
 
-<!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=155&section=header&text=AURAEYN%20KAIL&fontSize=54&fontColor=00FF66&desc=Vibe%20Coder%20%E2%80%A2%20Pure%20Joy%20Builds&descColor=FFD700&descSize=16&descAlignY=76" width="100%" alt="Auraeyn Kail" />
+<img src="assets/banner.svg" width="100%" alt="Auraeyn Kail, vibe coder" />
+<img src="assets/quote.svg" width="100%" alt="I don't work for money. I build purely for the joy of it. Got an interesting idea? Tell me, I might give it a try." />
+<img src="assets/h-apps.svg" width="100%" alt="Mobile apps" />
+<img src="assets/card1.svg" width="49%" alt="Ink: Minimal monochrome launcher" />
+<a href="https://apkpure.com/i-clock/com.ma.iclock/download"><img src="assets/card2.svg" width="49%" alt="i-Clock: Clean digital clock" /></a>
+<a href="https://github.com/MAHADI-CODE-commits/my-app/releases/download/v1.0/base.apk"><img src="assets/card3.svg" width="49%" alt="CallTask: Daily to-do tracker" /></a>
+<a href="https://apk-server-1yu.pages.dev/api/apps/bg-yt/download"><img src="assets/card4.svg" width="49%" alt="Adless YouTube: YouTube without ad interruptions" /></a>
+<a href="https://apk-server-1yu.pages.dev/api/apps/netos/download"><img src="assets/card5.svg" width="49%" alt="netOS: Privacy browser that wipes data on exit" /></a>
+<a href="https://apk-server-1yu.pages.dev/api/apps/qrsharepro/download"><img src="assets/card6.svg" width="49%" alt="QRShare Pro: Password-protected QR image sharing" /></a>
 
-<br/>
+<img src="assets/h-web.svg" width="100%" alt="Web builds" />
+<a href="https://vestig.pages.dev/"><img src="assets/card7.svg" width="49%" alt="Vestige: Product showcase" /></a>
+<a href="https://animon.pages.dev/"><img src="assets/card8.svg" width="49%" alt="Animon: Anime streaming" /></a>
+<a href="https://bhairab.pages.dev/"><img src="assets/card9.svg" width="49%" alt="All In Bhairab: Local services and emergency contacts" /></a>
+<a href="https://inter-plum.vercel.app/"><img src="assets/card10.svg" width="49%" alt="Netspeed.net: Internet speed test" /></a>
+<a href="https://qr-psi-two.vercel.app/"><img src="assets/card11.svg" width="49%" alt="Image QR Generator: Turn images into QR codes" /></a>
+<a href="https://qrsharepro.pages.dev/"><img src="assets/card12.svg" width="49%" alt="QRShare Pro Web: Password-protected QR toolkit" /></a>
 
-<!-- Typing Tagline -->
-<a href="https://auraeyn.pages.dev/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1100&color=00FF66&center=true&vCenter=true&multiline=true&width=760&height=74&lines=I+don't+work+for+money+%E2%80%94+just+a+vibe+coder+for+the+joy+of+it.;Got+an+interesting+idea%3F+Tell+me%2C+and+I+might+give+it+a+try." alt="Typing SVG" />
-</a>
+<a href="https://auraeyn.pages.dev/"><img src="assets/footer.svg" width="100%" alt="auraeyn.pages.dev" /></a>
 
-<br/>
-
-<!-- Sharp Badges -->
-<a href="https://auraeyn.pages.dev/"><img src="https://img.shields.io/badge/HUB-auraeyn.pages.dev-000000?style=for-the-badge&labelColor=000000&color=FFD700" /></a>
-<img src="https://img.shields.io/badge/ACCENT-NEON%20%2B%20GOLD-000000?style=for-the-badge&labelColor=00FF66&color=FFD700" />
-<img src="https://img.shields.io/badge/BUILDS-12%20LIVE-000000?style=for-the-badge&labelColor=000000&color=00FF66" />
-
-</div>
-
-<br/>
-
-### `// INK PREVIEW`
-<div align="center">
-  <a href="https://iili.io/oorvpN1.png">
-    <img src="https://iili.io/oorvpN1.png" alt="Ink Launcher Preview" width="420" />
-  </a>
-</div>
-
----
-
-### `// MOBILE APPS`
-
-| App | What it does | Get |
-| :--- | :--- | :---: |
-| **Ink** | Minimalist monochrome launcher for distraction-free navigation. | [Preview](https://iili.io/oorvpN1.png) |
-| **i-Clock** | Clean digital desk & quick-check clock. | [APK](https://apkpure.com/i-clock/com.ma.iclock/download) |
-| **CallTask** | Fast daily to-do & routine tracker. | [APK](https://github.com/MAHADI-CODE-commits/my-app/releases/download/v1.0/base.apk) |
-| **Adless YouTube** | Seamless YouTube playback without ad interruptions. | [APK](https://apk-server-1yu.pages.dev/api/apps/bg-yt/download) |
-| **netOS** | Zero-history privacy browser; wipes data on exit. | [APK](https://apk-server-1yu.pages.dev/api/apps/netos/download) |
-| **QRShare Pro (APK)** | Generate, scan & password-protect image QRs on Android. | [APK](https://apk-server-1yu.pages.dev/api/apps/qrsharepro/download) |
-
-### `// WEB BUILDS`
-
-| Project | What it does | Live |
-| :--- | :--- | :---: |
-| **Vestige** | Modern showcase platform for Vestige products. | [Open](https://vestig.pages.dev/) |
-| **Animon** | Ad-free anime streaming with easy downloads. | [Open](https://animon.pages.dev/) |
-| **All In Bhairab** | Local services & emergency contacts for Bhairab. | [Open](https://bhairab.pages.dev/) |
-| **Netspeed.net** | Real-time speed test & network analytics. | [Open](https://inter-plum.vercel.app/) |
-| **Image QR Generator** | Instant image-to-QR utility with minimalist UI. | [Open](https://qr-psi-two.vercel.app/) |
-| **QRShare Pro (Web)** | Password-protected QR image toolkit on the web. | [Open](https://qrsharepro.pages.dev/) |
-
----
-
-### `// STATS`
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Auraeyn&show_icons=true&bg_color=000000&title_color=FFD700&text_color=00FF66&icon_color=FFD700&border_color=00FF66&hide_border=false" height="160" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Auraeyn&layout=compact&bg_color=000000&title_color=FFD700&text_color=00FF66&border_color=FFD700&hide_border=false" height="160" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <br/>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=42&section=footer&text=STAY%20SHARP%20%E2%97%86%20%2300FF66%20%2B%20%23FFD700&fontColor=FFD700&fontSize=13" width="100%" />
 </div>
